@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafuna — Akıllı Kafein, Su & Uyku Saati Asistanı (iOS)</title>
+  <style>
+    :root {
+      --bg: #0f0a07;
+      --card: #1b120d;
+      --border: #332218;
+      --amber: #f5ab42;
+      --green: #68c987;
+      --blue: #46aef7;
+      --text: #fdfaf6;
+      --muted: #b7a79a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #24160e 0%, #0d0907 70%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 32px 20px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 40px; }
+    .logo { font-size: 24px; font-weight: 900; letter-spacing: -0.5px; color: var(--amber); text-decoration: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 48px 0 64px; }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 171, 66, 0.15);
+      color: var(--amber);
+      border: 1px solid rgba(245, 171, 66, 0.35);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 900; line-height: 1.12; margin-bottom: 20px; }
+    .subtitle { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #f9c257, #ea8b2c);
+      color: #000;
+      font-weight: 800;
+      padding: 16px 34px;
+      border-radius: 16px;
+      text-decoration: none;
+      font-size: 16px;
+      box-shadow: 0 12px 30px rgba(245, 171, 66, 0.25);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 40px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+    }
+    .card h3 { font-size: 19px; margin-bottom: 10px; color: var(--amber); }
+    .card p { font-size: 14px; color: var(--muted); }
+    footer {
+      margin-top: 80px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--amber); text-decoration: none; margin-left: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">☕️ Cafuna</a>
+      <div class="nav-links">
+        <a href="#features">Özellikler</a>
+        <a href="privacy.html">Gizlilik Politikası & EULA</a>
+        <a href="mailto:support@getcafuna.com">Destek</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="badge">iOS • APPLE WATCH • HEALTHKIT • SIRI</span>
+      <h1>Kahveni Keyifle İç,<br/>Gece Deliksiz Uyu.</h1>
+      <p class="subtitle">
+        Kandaki aktif kafein yarılanma eğrisini dakika dakika takip et, hedef uyku saatine göre kişisel "Son Kahve Saatini" öğren ve günlük su hedefini takip et.
+      </p>
+      <a href="#download" class="cta-btn">App Store'dan İndir</a>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>📉 Canlı Yarılanma Eğrisi</h3>
+        <p>İçtiğin her kahvenin ilk 45 dakikadaki emilimini ve biyolojik yarılanma ömrünle (3.0–8.5 saat) vücuttan atılımını canlı grafik üzerinde izle.</p>
+      </div>
+      <div class="card">
+        <h3>🔮 "Ya Şimdi İçersem?" Simülatörü</h3>
+        <p>Kahveyi içmeden önce gece 23:30 uykunda kanında kaç mg kafein bırakacağını test et; uykunu bozuyorsa akıllı alternatif önerisi al.</p>
+      </div>
+      <div class="card">
+        <h3>💧 Su Hatırlatıcısı</h3>
+        <p>Günlük su hedefini takip et; istersen kahveden 30 dakika sonra bir bardak su içmen için nazik bir bildirim al.</p>
+      </div>
+      <div class="card">
+        <h3>⚖️ Barista Gramaj & Barkod Çözücü</h3>
+        <p>V60, Espresso, Cezve demlemelerinde gramajdan kafein hesapla veya market kutu içeceklerindeki "mg/100ml" etiketlerini anında çöz.</p>
+      </div>
+      <div class="card">
+        <h3>☀️ Sabah 90 Dk Kortizol & 7 Gün Detoks</h3>
+        <p>Sabah uyandıktan sonra ilk 90 dakika adenozin temizlenme sayacıyla öğleden sonra çöküşünü önle; 7 günlük azaltma koçuyla toleransını sıfırla.</p>
+      </div>
+      <div class="card">
+        <h3>💸 Kahve Bütçesi & Şeker/Kalori</h3>
+        <p>Evde demleyerek ne kadar tasarruf ettiğini ve aromalı kahvelerden gelen gizli kalori (kcal) ile şekeri (g) takip et.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Cafuna. Tüm hakları saklıdır.</div>
+      <div>
+        <a href="privacy.html">Gizlilik Politikası (Privacy Policy)</a>
+        <a href="privacy.html#terms">Kullanım Koşulları (Terms of Use / EULA)</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
